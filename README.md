@@ -1,5 +1,7 @@
 # SLM Question Generator
 
+[Narrated walkthrough and case study](https://www.nayan.me/projects/slm) · 30s · saved CPU outputs · English captions
+
 **A 114.1M-parameter language model trained from scratch — give it a passage, get exam-style questions.**
 
 ### Live Demo
